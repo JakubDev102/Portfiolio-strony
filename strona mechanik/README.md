@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Car Mechanic Website
 
-## Getting Started
+## About the Project
 
-First, run the development server:
+This project is a website designed for a fictional car repair business. It is the first larger web development project that I have successfully completed, and it gave me an opportunity to apply my knowledge of web development in a practical way.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The website was created to present a car repair business, showcase its services, and provide visitors with an easy way to get in touch.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Technologies Used
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Next.js** – React-based framework used to build the website.
+- **React** – Used to create and organize reusable components.
+- **CSS Modules / CSS** – Used for styling, layout, animations, and responsive design.
+- **JavaScript / JSX** – Used to implement the website's functionality and structure.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Design and Development
 
-## Learn More
+The website's name and logo were created by me specifically for this project. They were intended to serve as a starting point for the visual identity of the fictional business rather than as a fully developed branding concept.
 
-To learn more about Next.js, take a look at the following resources:
+During development, I focused on:
+- Creating a clear and user-friendly layout.
+- Designing a responsive interface for different screen sizes.
+- Building reusable website components.
+- Implementing visual effects and animations.
+- Organizing the content into sections presenting the business and its services.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Use of AI Tools
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+AI tools were used as a supporting resource throughout the development process. I used them to explore design ideas, improve the visual appearance of the website, understand unfamiliar concepts, and find solutions to problems I encountered.
 
-## Deploy on Vercel
+However, the project was developed by me, and AI served as an assistance tool rather than a replacement for the development process.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project Goals and Experience
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The main goal of this project was to gain practical experience in building a complete website using Next.js. It helped me better understand component-based development, CSS styling, responsive design, and the overall process of creating a web application.
+
+As my first larger completed project, it also helped me identify areas in which I want to improve my skills and continue developing as a web developer.
