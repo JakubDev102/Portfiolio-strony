@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+
+.naglowek {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 90px;
+    position: sticky;
+    top: 0;
+    align-items: center;
+    background-image: url('/tlo.png');
+    background-size: 100% 100%;
+    box-shadow:
+        0px 8px 15px rgba(0, 0, 0, 0.45),
+        0px 15px 30px rgba(0, 0, 0, 0.20);
+    z-index: 1000;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow: visible;
+}
+
+.logoContainer {
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    height: 90px;
+    flex-shrink: 0;
+}
+
+.logo {
+    height: 120px;
+    width: auto;
+    margin-left: 25px;
+    z-index: 2;
+    position: relative;
+}
+
+.logoText {
+    height: 120px;
+    width: auto;
+    opacity: 0;
+    transform: translateX(-20px);
+    animation: revealLogoText 0.7s ease 0.3s both;
+    margin-left: -237px;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes revealLogoText {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.nawigacja {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+.lista {
+    display: flex;
+    gap: clamp(15px, 4vw, 65px);
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.lista a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding-bottom: 10px;
+    position: relative;
+}
+
+.lista a:hover {
+    color: red;
+}
+
+.lista a::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: red;
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.lista a:hover::after {
+    transform: scaleX(1);
+}
+
+.menuButton {
+    display: none;
+}
+
+@media (max-width: 1023px) {
+
+    .naglowek {
+        flex-direction: row;
+        min-height: 85px;
+        padding: 0 20px;
+        justify-content: space-between;
+        box-sizing: border-box;
+    }
+
+    .logoContainer {
+        height: 80px;
+        min-width: 0;
+    }
+
+    .logo {
+        height: 80px;
+        margin-left: 0;
+    }
+
+    .logoText {
+        height: 80px;
+        margin-left: -158px;
+    }
+
+    .menuButton {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+        width: 45px;
+        height: 45px;
+        padding: 0;
+        flex-shrink: 0;
+        border: none;
+        background: transparent;
+        cursor: pointer;
+        z-index: 4;
+    }
+
+    .menuButton span {
+        display: block;
+        width: 28px;
+        height: 3px;
+        background-color: white;
+        border-radius: 3px;
+        transition: 0.3s ease;
+    }
+
+    .menuButton .line1Open {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    .menuButton .line2Open {
+        opacity: 0;
+    }
+
+    .menuButton .line3Open {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+
+    .nawigacja {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        transform: translateY(-10px);
+        background-image: url('/tlo.png');
+        background-size: cover;
+        box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.4);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+    }
+
+    .nawigacja.menuOpen {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    .lista {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0;
+        padding: 10px 0;
+    }
+
+    .lista li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .lista a {
+        display: block;
+        padding: 16px 0;
+        font-size: 14px;
+    }
+
+    .lista a::after {
+        bottom: 7px;
+        left: 25%;
+        width: 50%;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .naglowek {
+        min-height: 75px;
+        padding: 0 12px;
+    }
+
+    .logoContainer {
+        height: 70px;
+    }
+
+    .logo {
+        height: 65px;
+    }
+
+    .logoText {
+        height: 65px;
+        margin-left: -128px;
+    }
+
+    .menuButton {
+        width: 45px;
+        height: 45px;
+    }
+}

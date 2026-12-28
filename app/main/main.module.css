@@ -1,0 +1,291 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&display=swap');
+
+.main {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.98) 0%,
+            rgba(0, 0, 0, 0.95) 15%,
+            rgba(0, 0, 0, 0.85) 30%,
+            rgba(0, 0, 0, 0.65) 45%,
+            rgba(0, 0, 0, 0.35) 65%,
+            rgba(0, 0, 0, 0.10) 85%,
+            transparent 100%
+        ),
+        url('/tlo-main.png');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: clamp(600px, 100vh, 800px);
+    padding: 25px 0 35px;
+    display: flex;
+    align-items: flex-start;
+    box-sizing: border-box;
+    scroll-margin-top: 120px;
+
+
+}
+
+.opis {
+    padding-left: 120px;
+    font-family: 'Oswald', sans-serif;
+    color: white;
+}
+
+.opis h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(30px, 5vw, 80px);
+    color: white;
+    margin: 10px 0 5px;
+    line-height: 1.15;
+}
+
+.main h1 span {
+    color: red;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(60px, 8vw, 120px);
+}
+
+.opis p {
+    margin: 0;
+    padding: 0;
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(18px, 2vw, 30px);
+    color: white;
+    max-width: 600px;
+    line-height: 1.5;
+}
+
+.opis p span {
+    color: red;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(35px, 4vw, 50px);
+}
+
+.guzik {
+    display: flex;
+    justify-content: flex-start;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.button1,
+.button2 {
+    text-decoration: none;
+    background-color: transparent;
+    color: white;
+    padding: 14px 28px;
+    border: 2px solid red;
+    border-radius: 3px;
+    font-size: clamp(14px, 1.5vw, 19px);
+    cursor: pointer;
+    font-family: 'Oswald', sans-serif;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.button1:hover,
+.button2:hover {
+    background-color: red;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.35);
+    transform: translateY(-3px);
+}
+
+@media (max-width: 1024px) and (min-width: 481px) {
+    .main {
+        min-height: 600px;
+        align-items: center;
+        padding: 35px 0;
+    }
+
+    .opis {
+        padding-left: 60px;
+        padding-right: 30px;
+    }
+
+    .opis h1 {
+        font-size: clamp(45px, 6vw, 65px);
+    }
+
+    .main h1 span {
+        font-size: clamp(65px, 9vw, 95px);
+    }
+
+    .opis p {
+        max-width: 520px;
+        font-size: 23px;
+    }
+
+    .opis p span {
+        font-size: 42px;
+    }
+
+    .guzik {
+        gap: 15px;
+    }
+
+    .button1,
+    .button2 {
+        padding: 12px 20px;
+    }
+}
+
+@media (max-width: 768px) and (min-width: 481px) {
+    .main {
+        min-height: 550px;
+        background-position: center, 65% center;
+    }
+
+    .opis {
+        padding-left: 35px;
+        padding-right: 20px;
+    }
+
+    .opis h1 {
+        font-size: 48px;
+        margin-bottom: 15px;
+    }
+
+    .main h1 span {
+        font-size: 70px;
+    }
+
+    .opis p {
+        max-width: 400px;
+        font-size: 19px;
+        line-height: 1.5;
+    }
+
+    .opis p span {
+        font-size: 37px;
+    }
+
+    .guzik {
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 23px;
+    }
+
+    .button1,
+    .button2 {
+        padding: 11px 15px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main {
+        min-height: 0;
+        padding: 30px 0 35px;
+        justify-content: center;
+        align-items: center;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(0, 0, 0, 0.94) 0%,
+                rgba(0, 0, 0, 0.85) 50%,
+                rgba(0, 0, 0, 0.55) 100%
+            ),
+            url('/tlo-main.png');
+
+        background-size: cover;
+        background-position: center, 68% center;
+    }
+
+    .opis {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0 18px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .opis h1 {
+        font-size: 38px;
+        line-height: 1.15;
+        margin: 0 0 18px;
+    }
+
+    .main h1 span {
+        font-size: 54px;
+    }
+
+    .opis p {
+        max-width: 340px;
+        width: 100%;
+        font-size: 16px;
+        line-height: 1.55;
+        margin: 0;
+    }
+
+    .opis p span {
+        display: block;
+        font-size: 36px;
+        line-height: 1.2;
+        margin-bottom: 10px;
+    }
+
+    .guzik {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        gap: 8px;
+        margin-top: 24px;
+    }
+
+    .button1,
+    .button2 {
+        flex: 1;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 11px 5px;
+        font-size: 11px;
+        letter-spacing: 0.3px;
+        white-space: nowrap;
+    }
+
+    .button1:hover,
+    .button2:hover {
+        transform: none;
+    }
+}
+
+@media (max-width: 360px) {
+    .opis {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .opis h1 {
+        font-size: 34px;
+    }
+
+    .main h1 span {
+        font-size: 49px;
+    }
+
+    .opis p {
+        font-size: 15px;
+    }
+
+    .opis p span {
+        font-size: 33px;
+    }
+
+    .button1,
+    .button2 {
+        font-size: 10px;
+        padding: 10px 3px;
+    }
+}

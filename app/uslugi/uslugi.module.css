@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+.section {
+    margin-top: 20px;
+}
+
+.banner {
+    height: clamp(55px, 6vw, 75px);
+    display: grid;
+    place-items: center;
+    background: url('/uslugiBackground.png') center / 100% 360% no-repeat;
+    scroll-margin-top: 120px;
+}
+
+.banner h1 {
+    margin: 0;
+    color: white;
+    font: 500 clamp(26px, 3.5vw, 38px) 'Oswald', sans-serif;
+    letter-spacing: 2px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.services {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 55px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.service {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid #ddd;
+}
+
+.service:last-child {
+    border-bottom: none;
+}
+
+.photo {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+    border: 3px solid #e00000;
+    border-radius: 12px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    filter: brightness(0.65);
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.55),
+        transparent
+    );
+    pointer-events: none;
+}
+
+.photoTitle {
+    position: absolute;
+    z-index: 1;
+    left: 22px;
+    bottom: 20px;
+    max-width: 80%;
+    color: white;
+    font: 700 clamp(24px, 2.5vw, 32px) 'Oswald', sans-serif;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+}
+
+.serviceContent {
+    font-family: 'Oswald', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #222;
+}
+
+.serviceContent h2 {
+    margin: 0 0 15px;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+.serviceContent p {
+    margin: 0 0 18px;
+    color: #444;
+}
+
+.serviceContent ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.serviceContent li {
+    margin: 9px 0;
+}
+
+.serviceContent li::before {
+    content: "✓";
+    margin-right: 12px;
+    color: #e00000;
+    font-weight: 700;
+}
+
+.service:nth-child(even) .photo {
+    grid-column: 2;
+}
+
+.service:nth-child(even) .serviceContent {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+@media (max-width: 900px) {
+    .services {
+        padding: 40px 24px;
+        gap: 35px;
+    }
+
+    .service {
+        gap: 25px;
+    }
+
+    .photo {
+        height: 220px;
+    }
+
+    .serviceContent {
+        font-size: 17px;
+    }
+
+    .serviceContent h2 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 760px) {
+    .banner {
+        height: 65px;
+    }
+
+    .services {
+        padding: 30px 18px;
+        gap: 35px;
+    }
+
+    .service {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        padding-bottom: 28px;
+        align-items: stretch;
+    }
+
+    .photo {
+        width: 100%;
+        height: 210px;
+        box-sizing: border-box;
+    }
+
+    .photoTitle {
+        left: 17px;
+        bottom: 15px;
+        font-size: 25px;
+    }
+
+    .serviceContent {
+        padding: 0 3px;
+        font-size: 17px;
+        line-height: 1.55;
+    }
+
+    .serviceContent h2 {
+        font-size: 25px;
+        margin-bottom: 10px;
+    }
+
+    .serviceContent p {
+        margin-bottom: 12px;
+    }
+
+    .serviceContent li {
+        margin: 7px 0;
+    }
+}
+
+@media (max-width: 400px) {
+    .services {
+        padding: 25px 13px;
+    }
+
+    .photo {
+        height: 180px;
+    }
+
+    .serviceContent {
+        font-size: 16px;
+    }
+
+    .serviceContent h2 {
+        font-size: 23px;
+    }
+
+    .photoTitle {
+        font-size: 22px;
+    }
+}
