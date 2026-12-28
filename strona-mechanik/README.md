@@ -13,16 +13,16 @@ The website was created to present a car repair business, showcase its services,
 ## Website Preview
 
 ### Homepage
-![Homepage](screenshots/Zrzut%20ekranu%202026-12-28%20222538.png)
+![Homepage](Zrzut%20ekranu%202026-12-28%20222538.png)
 
 ### Services
-![Services](screenshots/Zrzut%20ekranu%202026-12-28%20222554.png)
+![Services](Zrzut%20ekranu%202026-12-28%20222554.png)
 
 ### Website Sections
-![Website Section](screenshots/Zrzut%20ekranu%202026-12-28%20222602.png)
+![Website Section](Zrzut%20ekranu%202026-12-28%20222602.png)
 
 ### Contact
-![Contact](screenshots/Zrzut%20ekranu%202026-12-28%20222616.png)
+![Contact](Zrzut%20ekranu%202026-12-28%20222616.png)
 
 ## Technologies Used
 
