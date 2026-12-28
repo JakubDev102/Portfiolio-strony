@@ -13,7 +13,7 @@ The website was created to present a car repair business, showcase its services,
 ## Website Preview
 
 ### Homepage
-![Homepage](screenshots/homepage.png)
+![Homepage](Zrzut ekranu 2026-12-28 222538.png)
 
 ### Services
 ![Services](screenshots/services.png)
