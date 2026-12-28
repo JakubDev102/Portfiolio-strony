@@ -1,10 +1,25 @@
-# Car Mechanic Website
+# Car Mechanic Website – FastPawel
+
+## Live Demo
+
+**[View the live website](https://strona-mechanik.vercel.app/)**
 
 ## About the Project
 
 This project is a website designed for a fictional car repair business. It is the first larger web development project that I have successfully completed, and it gave me an opportunity to apply my knowledge of web development in a practical way.
 
 The website was created to present a car repair business, showcase its services, and provide visitors with an easy way to get in touch.
+
+## Website Preview
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Services
+![Services](screenshots/services.png)
+
+### Contact
+![Contact](screenshots/contact.png)
 
 ## Technologies Used
 
